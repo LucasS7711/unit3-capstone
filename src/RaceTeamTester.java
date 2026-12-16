@@ -15,6 +15,6 @@ public class RaceTeamTester {
       
       System.out.println(Ferrari.getDriver());
       System.out.println(Mercedes.getDriver());
-      System.out.println(RaceTeam.getObjectCount());
+      System.out.println(Ferrari.getObjectCount());
    }
 }

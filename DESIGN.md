@@ -11,4 +11,4 @@ It is a constructor that helps new teams start. You choose a name and what your 
 **How do you ensure the creation counter increases exactly once per object?**
 you increase once only when an object is created
 **What does your tester demonstrate?**
-It creates a few popular teams and starts a new one for Ford to show how teams can start.
+It creates a few popular teams and starts a new one for Ford to show how teams can start. It also displays the stats of the teams and the drivers.
