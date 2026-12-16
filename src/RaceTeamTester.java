@@ -13,8 +13,6 @@ public class RaceTeamTester {
       System.out.println(Mercedes.toString());
       System.out.println(Ford.toString());
       
-      System.out.println(Ferrari.getDriver());
-      System.out.println(Mercedes.getDriver());
       System.out.println(Ferrari.getObjectCount());
    }
 }

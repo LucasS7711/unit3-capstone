@@ -69,7 +69,7 @@ public class RaceTeam {
    public int getObjectCount() {
       return teamCount;
    }
-   public String getDriver() {
-      return driver.toString();
+   public Driver getDriver() {
+      return driver;
    }
 }
