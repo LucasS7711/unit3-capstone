@@ -7,7 +7,8 @@ The RaceTeam class represents and entire team, like Scudareria Ferrari, and the 
 **What defaults does your no-argument constructor use, and why?**
 It will create the Scudareria ferrari team, because they are one of my favorite teams
 **What is the purpose of your third constructor? Which arguments does it accept?**
-
+It is a constructor that helps new teams start. You choose a name and what your budget is, and later you can hire drivers, engineers, and get your inspection.
 **How do you ensure the creation counter increases exactly once per object?**
 you increase once only when an object is created
 **What does your tester demonstrate?**
+It creates a few popular teams and starts a new one for Ford to show how teams can start.
